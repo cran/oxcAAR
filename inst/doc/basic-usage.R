@@ -56,7 +56,7 @@ my_sum_sim<-oxcalSumSim(
 str(my_sum_sim)
 plot(my_sum_sim)
 
-## ---- echo=F------------------------------------------------------------------
+## ----echo=F-------------------------------------------------------------------
 library(knitr)
 hook_output <- knit_hooks$get("output")
 knit_hooks$set(output = function(x, options) {
@@ -86,7 +86,7 @@ cat(my_dates)
 my_sum <- oxcal_Sum(my_dates)
 cat(my_sum)
 
-## ---- output.lines=8----------------------------------------------------------
+## ----output.lines=8-----------------------------------------------------------
 knitr::opts_chunk$set(cache=TRUE)
 my_oxcal_code <- ' Plot()
  {
@@ -109,12 +109,12 @@ my_oxcal_code <- ' Plot()
 my_result_file <- executeOxcalScript(my_oxcal_code)
 my_result_text <- readOxcalOutput(my_result_file)
 
-## ---- output.lines=8----------------------------------------------------------
+## ----output.lines=8-----------------------------------------------------------
 my_result_data <- parseOxcalOutput(my_result_text)
 str(my_result_data)
 print(my_result_data)
 
-## ---- output.lines=8----------------------------------------------------------
+## ----output.lines=8-----------------------------------------------------------
 my_result_data <- parseFullOxcalOutput(my_result_text)
 str(my_result_data)
 
