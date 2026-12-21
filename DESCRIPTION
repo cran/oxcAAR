@@ -1,8 +1,8 @@
 Package: oxcAAR
 Type: Package
 Title: Interface to 'OxCal' Radiocarbon Calibration
-Version: 1.1.2
-Date: 2025-12-12
+Version: 1.1.3
+Date: 2026-12-21
 Authors@R: c(
   person("Hinz", "Martin", email = "martin.hinz@ufg.uni-kiel.de", role = c("aut", "cre")),
   person("Clemens", "Schmid", email = "clemens@nevrome.de", role = c("aut")),
@@ -14,14 +14,14 @@ License: GPL-2 | file LICENSE
 Imports: stringi, stringr, jsonlite
 Suggests: knitr, testthat, rmarkdown, ggplot2, ggridges, methods
 VignetteBuilder: knitr
-RoxygenNote: 7.3.3
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2025-12-12 14:11:57 UTC; martin
+Packaged: 2026-12-21 10:54:48 UTC; martin
 Author: Hinz Martin [aut, cre],
   Clemens Schmid [aut],
   Daniel Knitter [aut],
   Carolin Tietze [aut]
 Maintainer: Hinz Martin <martin.hinz@ufg.uni-kiel.de>
 Repository: CRAN
-Date/Publication: 2025-12-12 15:50:02 UTC
+Date/Publication: 2026-12-21 13:20:09 UTC
